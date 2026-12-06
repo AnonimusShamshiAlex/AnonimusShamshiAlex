@@ -1,12 +1,11 @@
 <div align="center">
-  <img src="./banner.jpg" alt="My DIY Gadgets & Software Lab" width="100%" />
+  <img src="./baner.jpg" alt="My DIY Gadgets & Software Lab" width="100%" />
   
   <h1>🚀 My DIY Gadgets & Software Lab</h1>
   <p>Custom operating system from scratch, AI voice assistants, ESP32 hardware gadgets & indie games.</p>
   
   <p>
     <a href="https://hackaday.io/list/207587-my-diy-gadgets-software-lab">
-      <img src="https://shields.io" alt="Hackaday List" />
     </a>
   </p>
 </div>
