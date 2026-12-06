@@ -21,5 +21,7 @@
 | **👓 FLEY Glasses 1.0** | Smart Hardware | ESP32-S3 smart glasses with real-time vision & voice AI — [GitHub](https://github.com/AnonimusShamshiAlex/FleyAIGlasses) |
 | **📟 DrTool** | Cyber Hardware | ESP32 pocket multitool for network diagnostics & security auditing — [GitHub](https://github.com/AnonimusShamshiAlex/drtoolos) |
 | **📷 TeleBug S3** | IoT / Security | Autonomous ESP32-S3-CAM + microphone Telegram monitor — [GitHub](https://github.com/AnonimusShamshiAlex/esp32camphotoaudeiotg) |
-| **🎮 NightWatchPSX** | Indie Game (C++) | Multiplayer retro PS1-style horror game — [View on Hackaday](https://hackaday.io/list/207587-my-diy-gadgets-software-lab) |
+| **🎮 NightWatchPSX** | Indie Game (C++) | Multiplayer retro PS1-style horror game — [Github](https://github.com/AnonimusShamshiAlex/NightWatchPSX) |
+
+View on Hackaday https://github.com/AnonimusShamshiAlex/NightWatchPSX
 
