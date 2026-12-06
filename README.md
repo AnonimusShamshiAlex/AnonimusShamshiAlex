@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.png" alt="My DIY Gadgets & Software Lab" width="100%" />
+  <img src="./banner.jpg" alt="My DIY Gadgets & Software Lab" width="100%" />
   
   <h1>🚀 My DIY Gadgets & Software Lab</h1>
   <p>Custom operating system from scratch, AI voice assistants, ESP32 hardware gadgets & indie games.</p>
