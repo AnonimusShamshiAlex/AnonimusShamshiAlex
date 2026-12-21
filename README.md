@@ -23,7 +23,7 @@
 | **📷 TeleBug S3** | IoT / Security | Autonomous ESP32-S3-CAM + microphone Telegram monitor — [GitHub](https://github.com/AnonimusShamshiAlex/esp32camphotoaudeiotg) |
 | **🎮 NightWatchPSX** | Indie Game (C++) | Multiplayer retro PS1-style horror game — [Github](https://github.com/AnonimusShamshiAlex/NightWatchPSX) |
 | **🛸 Jammer** | Mini Jammer 5m | ESP32 WROOM + NRF24 Jammer  — [Hackday](https://hackaday.io/project/207591-mini-jammer-5m) |
-| **🤖 Tg BOT** | Video and music from any link  — [Tg bot](https://tgbotdownloadlink.netlify.app) |
+| **🤖 Tg BOT** | Video and music from any link| Tg bot download link — [Tg bot](https://tgbotdownloadlink.netlify.app) |
 
 View on Hackaday https://hackaday.io/list/207587-my-diy-gadgets-software-lab
 
