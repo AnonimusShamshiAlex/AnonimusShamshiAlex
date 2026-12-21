@@ -18,6 +18,7 @@
 | :--- | :--- | :--- |
 | **🍋 LimonOS** | OS Dev (C / ASM) | Custom 64-bit monolithic OS written from scratch with GUI & networking — [GitHub](https://github.com/AnonimusShamshiAlex/LimonOS) |
 | **🎙 FLEY AI** | Voice Assistant | Futuristic AI assistant for PC & Android control — [Windows](https://github.com/AnonimusShamshiAlex/FLEYAI) • [Linux](https://github.com/AnonimusShamshiAlex/FLEYAILinux) • [Android](https://github.com/AnonimusShamshiAlex/FLEYAI-ANDROID) • [WEB](https://github.com/AnonimusShamshiAlex/FLEYAIWEB) |
+ • [FLEYAI TGBOT](https://github.com/AnonimusShamshiAlex/FLEYAITGBOT) |
 | **👓 FLEY Glasses 1.0** | Smart Hardware | ESP32-S3 smart glasses with real-time vision & voice AI — [GitHub](https://github.com/AnonimusShamshiAlex/FleyAIGlasses) |
 | **📟 DrTool** | Cyber Hardware | ESP32 pocket multitool for network diagnostics & security auditing — [GitHub](https://github.com/AnonimusShamshiAlex/drtoolos) |
 | **📷 TeleBug S3** | IoT / Security | Autonomous ESP32-S3-CAM + microphone Telegram monitor — [GitHub](https://github.com/AnonimusShamshiAlex/esp32camphotoaudeiotg) |
